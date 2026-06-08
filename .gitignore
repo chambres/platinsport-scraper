@@ -1,0 +1,4 @@
+platinsport_scraper
+*.exe
+__pycache__/
+source-list.html
